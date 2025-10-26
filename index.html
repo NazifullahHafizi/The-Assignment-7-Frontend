@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Assignment #7 — jQuery (Nazifullah)</title>
+<link rel="stylesheet" href="style.css"/>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>jQuery Interactive Showcase <small>Assignment #7</small></h1>
+    </div>
+    <div class="meta">
+      <strong>Student:</strong> <span id="studentName">Nazifullah</span>
+      <span class="sep">•</span>
+      <strong>Group:</strong> <span id="studentGroup">Your Group</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card muted" id="task-0">
+    <h2>Task 0 — Setup</h2>
+    <div class="row">
+      <label>Name<input type="text" id="metaName" placeholder="Your name"/></label>
+      <label>Group<input type="text" id="metaGroup" placeholder="Your group"/></label>
+      <button id="applyMeta" class="btn pri">Apply</button>
+      <button id="resetMeta" class="btn">Reset</button>
+      <button id="theme" class="btn">Theme</button>
+    </div>
+    <pre class="log" id="readyLog"></pre>
+  </section>
+
+  <section class="card" id="task-1">
+    <h2>Task 1 — Selectors & CSS</h2>
+    <div class="sel">
+      <p id="byId">Select by ID</p>
+      <p class="byClass">Select by class</p>
+      <p>Select by tag</p>
+    </div>
+    <div class="row">
+      <button class="btn" id="changeText">text/html</button>
+      <button class="btn" id="changeStyle">css</button>
+      <button class="btn" id="resetSelectors">Reset</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-2">
+    <h2>Task 2 — Visibility</h2>
+    <p id="visText">Visibility demo</p>
+    <div class="row">
+      <button class="btn" id="hideBtn">Hide</button>
+      <button class="btn" id="showBtn">Show</button>
+      <button class="btn" id="toggleBtn">Toggle</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-3">
+    <h2>Task 3 — Fade</h2>
+    <img id="fadeImg" alt="Image"/>
+    <div class="row">
+      <button class="btn" id="fadeInBtn">fadeIn</button>
+      <button class="btn" id="fadeOutBtn">fadeOut</button>
+      <button class="btn" id="fadeToggleBtn">fadeToggle</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-4">
+    <h2>Task 4 — Slide</h2>
+    <button class="btn pri" id="slideToggleBtn">Toggle Panel</button>
+    <div id="slidePanel" class="panel"><p>Collapsible panel</p></div>
+    <div class="row">
+      <button class="btn" id="slideUpBtn">slideUp</button>
+      <button class="btn" id="slideDownBtn">slideDown</button>
+      <button class="btn" id="slideToggleBtn2">slideToggle</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-5">
+    <h2>Task 5 — Add & Remove</h2>
+    <ul id="dynamicList" class="list"><li>Item A</li><li>Item B</li></ul>
+    <div class="row">
+      <input type="text" id="newItemText" placeholder="New item"/>
+      <button class="btn" id="prependItem">Prepend</button>
+      <button class="btn" id="appendItem">Append</button>
+      <button class="btn danger" id="removeLast">Remove Last</button>
+      <button class="btn outline" id="clearAll">Clear All</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-6">
+    <h2>Task 6 — Attributes</h2>
+    <div class="grid">
+      <div>
+        <img id="attrImg" alt="Attr"/>
+        <div class="row">
+          <button class="btn" id="swapImg">Change Image</button>
+          <button class="btn" id="resetImg">Reset</button>
+        </div>
+      </div>
+      <div>
+        <a id="attrLink" href="https://code.jquery.com" target="_blank">Open jQuery CDN</a>
+        <div class="row">
+          <input type="url" id="newHref" placeholder="https://example.com"/>
+          <button class="btn" id="changeHref">Change href</button>
+          <button class="btn" id="resetHref">Reset href</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="task-7">
+    <h2>Task 7 — Form Interaction</h2>
+    <form id="liveForm" class="grid" autocomplete="off">
+      <label>Name<input type="text" id="nameInput"/></label>
+      <label>Email<input type="email" id="emailInput"/></label>
+      <button class="btn pri" type="submit">Submit</button>
+    </form>
+    <div class="live">
+      <p><strong>Live Name:</strong> <span id="liveName">—</span></p>
+      <p><strong>Live Email:</strong> <span id="liveEmail">—</span></p>
+    </div>
+  </section>
+
+  <section class="card" id="task-8">
+    <h2>Task 8 — Basic Animation</h2>
+    <div class="stage"><div id="box" class="box"></div></div>
+    <div class="row">
+      <button class="btn" id="growMove">Grow & Move</button>
+      <button class="btn outline" id="resetBox">Reset</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-9">
+    <h2>Task 9 — Sequential Animations</h2>
+    <div class="row">
+      <button class="btn" id="seqAnim">Run Sequence</button>
+      <button class="btn outline" id="stopSeq">Stop</button>
+    </div>
+  </section>
+
+  <section class="card" id="task-10">
+    <h2>Task 10 — Combined Animation</h2>
+    <div class="row"><button class="btn" id="comboAnim">Combine</button></div>
+  </section>
+
+  <section class="card accent" id="task-11">
+    <h2>Task 11 — Mini Projects</h2>
+    <h3>Image Gallery</h3>
+    <div class="gallery" id="gallery"></div>
+    <div class="lightbox" id="lightbox"><img id="lightboxImg"/></div>
+    <h3>Accordion</h3>
+    <div class="accordion" id="accordion">
+      <div class="acc-item"><button class="acc-title">Section A</button><div class="acc-content"><p>Content A</p></div></div>
+      <div class="acc-item"><button class="acc-title">Section B</button><div class="acc-content"><p>Content B</p></div></div>
+      <div class="acc-item"><button class="acc-title">Section C</button><div class="acc-content"><p>Content C</p></div></div>
+    </div>
+    <h3>Bouncing Ball</h3>
+    <div class="stage tall"><div id="ball" class="ball"></div></div>
+    <div class="row">
+      <button class="btn" id="startBounce">Start</button>
+      <button class="btn outline" id="stopBounce">Stop</button>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr wrap"><small>© jQuery Project by Nazifullah</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
